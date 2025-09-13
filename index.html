@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="card">
+        <h1 class="main-heading-decoration">Time Complexity</h1>
+        <div>
+            <div class="d-flex flex-row justify-content-between">
+                <p class="heading-decoration">Question-1: ~ GATE 2024 Set 2</p>
+                <div>
+                    <button style="font-size:30px;" id="time1" class="btn btn-secondary mr-3"></button>
+                </div>
+            </div>
+            <div class="apply-padding box">
+                <P>Let 𝑇(𝑛) be the recurrence relation defined as follows:<br />
+                    𝑇(0) = 1,<br />
+                    𝑇(1) = 2, and<br />
+                    𝑇(𝑛) = 5𝑇(𝑛 − 1) − 6𝑇(𝑛 − 2) for 𝑛 ≥ 2<br />
+                    Which one of the following statements is TRUE?<br />
+                </P>
+                <div class="option">
+                    <input type="radio" id="q1opt1" name="question1">
+                    <label for="q1opt1">𝑇(𝑛) = Θ(2
+                        <sup>𝑛</sup>
+                        )</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q1opt2" name="question1">
+                    <label for="q1opt2">𝑇(𝑛) = Θ(𝑛2
+                        <sup>𝑛</sup>
+                        )</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q1opt3" name="question1">
+                    <label for="q1opt3">𝑇(𝑛) = Θ(3
+                        <sup>𝑛</sup>
+                        )</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q1opt4" name="question1">
+                    <label for="q1opt4">𝑇(𝑛) = Θ(𝑛3
+                        <sup>𝑛</sup>
+                        )</label>
+                </div>
+                <p id="cw1" class="correct-wrong"></p>
+                <p id="tt1" class="time-decoration"></p>
+                <div class="centering">
+                    <button onclick="checkAnswer()" class="btn btn-primary mt-3" id="submit1"> submit </button>
+                </div>
+            </div>
+            <div class="centering" id="answer1">
+                <button class="btn btn-secondary">click here for Answer</button>
+            </div>
+            <div style="font-size: 30px;" id="paragraph1" class="centering">
+                2<sup>0</sup>+2<sup>1</sup>+2<sup>2</sup>+2<sup>3</sup>+2<sup>4</sup>+2<sup>5</sup>+2<sup>6</sup>+--------+2<sup>n-1</sup><br />
+                2<sup>n</sup>-1<br />
+                <button style="font-size: 30px;" class="btn btn-info">T(n) = &theta;(2<sup>n</sup>)</button>
+            </div>
+            <div class="d-flex flex-row justify-content-between">
+                <button class="btn btn-danger" style="height:35px; margin-bottom:20px;">prev</button>
+                <a href="#question2" class="btn btn-primary" style="height:35px; ">Next</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
